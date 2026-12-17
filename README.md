@@ -1,5 +1,7 @@
 # netmhc2pan <img src="man/figures/logo.svg" align="right" height="139" alt="netmhc2pan logo" />
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/netmhc2pan/).
+
 [![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/netmhc2pan)](https://cran.r-project.org/package=netmhc2pan)
 [![](http://cranlogs.r-pkg.org/badges/grand-total/netmhc2pan)]( https://CRAN.R-project.org/package=netmhc2pan)
 [![](http://cranlogs.r-pkg.org/badges/netmhc2pan)](https://CRAN.R-project.org/package=netmhc2pan)
