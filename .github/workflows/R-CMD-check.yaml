@@ -77,6 +77,8 @@ jobs:
         shell: Rscript {0}
 
       - name: Test coverage
+        env:
+          INSTALL_NETMHC2PAN: ${{ matrix.install_netmhc2pan }}
         run: if [[ "$INSTALL_NETMHC2PAN" == true ]]; then Rscript -e 'covr::codecov()'; fi
 
       - name: Lint
